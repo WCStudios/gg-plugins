@@ -3068,10 +3068,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.0",
-      "size": 78984,
-      "sha256": "da7ead85ce1e02267b1e1d2819bef69e18255e283f9c6a7249436d37c1631347",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/flux-1.0.zip",
+      "version": "1.1",
+      "size": 1692026,
+      "sha256": "c5fad59f60489a671fe8e446c77f15304ce44e93afe5901a871191ee2ee34874",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/flux-1.1.zip",
       "files": [
         {
           "p": 2,
@@ -3079,18 +3079,32 @@
           "h": "7225e83499b05b5d0256e8a2633e1e42235be22595f9b776d6efdaab83430481"
         },
         {
+          "p": 2,
+          "f": "GG_FluxStudio.fuse",
+          "h": "880b92daec1d9c873485523efd56bc9177f49e992b73a83ca9174b5fc1cd2c19"
+        },
+        {
+          "p": 2,
+          "f": "GG_FluxTextEngine.fuse",
+          "h": "14dad52cec1306736e1f52f81d924c6ecc5a107c005d877268988f4520b6d8f9"
+        },
+        {
           "p": 1,
           "f": "Grain&Gate/Flux | Grain&Gate/Morph Layer | Flux.setting",
-          "h": "8b9096350ce9b5a2be3d053a6080c7dda007b14dc7679697c9004cfb8a9e2b30"
+          "h": "9e4cc7db01a9fcddceb9b113c7c5f58f585440835127275eaecd275528558dee"
         },
         {
           "p": 0,
           "f": "Grain&Gate/Flux | Grain&Gate/Morph | Flux.setting",
-          "h": "d19b3fdf407e3db6b8eca1e9e063f6626265f4f379bc2c73ba13b2ec93c8b230"
+          "h": "65d68b38f940134302a317aecb7841d43042022cb0c6cdc969ff752c767939bc"
         }
       ],
-      "notes": "Morph Layer | Flux: one shape morphing through poses, as a layer and as an effect.",
+      "notes": "Flux Studio: Text and Element objects inside the morph (text follows shapes and pieces), Blocks and Sequence presets on picture cards, and opt-in Live marker timing. Restart Resolve after updating.",
       "history": [
+        {
+          "v": "1.1",
+          "note": "Flux Studio: Text and Element objects inside the morph (text follows shapes and pieces), Blocks and Sequence presets on picture cards, and opt-in Live marker timing. Restart Resolve after updating."
+        },
         {
           "v": "1.0",
           "note": "Morph Layer | Flux: one shape morphing through poses, as a layer and as an effect."
@@ -3103,7 +3117,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-11-29T05:25:28.372057Z",
+  "updatedAt": "2026-11-30T22:42:08.016623Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
