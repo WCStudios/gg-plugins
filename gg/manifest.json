@@ -1067,10 +1067,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.5",
-      "size": 281598,
-      "sha256": "9180ea21a448c71e9e09217590bfa13fdb466d039f6eee243831a1582516a6a2",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.5.zip",
+      "version": "1.6",
+      "size": 291703,
+      "sha256": "b74b2b449759c3b8f56dbeb02fa72e101a2fc993e65398652fea2156c461dd30",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.6.zip",
       "files": [
         {
           "p": 2,
@@ -1081,6 +1081,11 @@
           "p": 2,
           "f": "GG_ShiftCam.fuse",
           "h": "1c83b67a3f768b901191f6a527a7228ac7f8efc25a55db5a2a46469020631d90"
+        },
+        {
+          "p": 2,
+          "f": "GG_ShiftCore.fuse",
+          "h": "c92861627e4fcb522634454ec8a5be651da4f31caf6b4e74b6ad9e6bc8032d92"
         },
         {
           "p": 2,
@@ -1153,11 +1158,15 @@
         "Transition Layer",
         "Shift Lab"
       ],
-      "notes": "Transition Layer runs on the new Shift camera engine. Restart Resolve after updating.",
+      "notes": "Adds the Shift Core engine (GG_ShiftCore) so projects made with the Shift Core test open on every Mac. Restart Resolve after updating.",
       "requires": [
         "gg-film-burns"
       ],
       "history": [
+        {
+          "v": "1.6",
+          "note": "Adds the Shift Core engine (GG_ShiftCore) so projects made with the Shift Core test open on every Mac. Restart Resolve after updating."
+        },
         {
           "v": "1.5",
           "note": "Transition Layer runs on the new Shift camera engine. Restart Resolve after updating."
@@ -3117,7 +3126,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-11-30T22:42:08.016623Z",
+  "updatedAt": "2026-12-01T00:15:38.635160Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
