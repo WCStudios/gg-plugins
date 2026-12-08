@@ -1512,10 +1512,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.11",
-      "size": 1788385,
-      "sha256": "3d04af0d083219646e9f0b716b16adfca908748fd9f8bdd9d2601e382a577be5",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/text-tools-1.11.zip",
+      "version": "1.12",
+      "size": 3207656,
+      "sha256": "5cc95db9e5c925981d404b700d75bed1ddd9c82c746ad57574f5941118ab34de",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/text-tools-1.12.zip",
       "files": [
         {
           "p": 1,
@@ -1525,12 +1525,22 @@
         {
           "p": 1,
           "f": "GG_CipherCore.fuse",
-          "h": "53a0ba16b06af5871a6ed0b1e364bf73f3d53970b07a26aea43e2c18eacf024b"
+          "h": "a0d5326e14f54f52d29cca531ce992d3ef1e694d3076f06d3a762515b6b2fdd7"
+        },
+        {
+          "p": 1,
+          "f": "GG_CipherShapes.fuse",
+          "h": "abf6ef33e89aa23f25546f0bea6930f48479001e1caa72cb34462ff0f9c4cf34"
+        },
+        {
+          "p": 1,
+          "f": "GG_CreditCore.fuse",
+          "h": "f558264cbdff9e92bbbdbd1ed89de13e0699bbc5918bd65b20d36332bb49c89d"
         },
         {
           "p": 1,
           "f": "GG_TextEngine.fuse",
-          "h": "49fcd1023f5cd1cd473cb528e8628ca333b984102a5ef84cd227e22449f7c3fe"
+          "h": "0f9c01ad842bdcf939a8f0b334d02bb1eccfa27e89d13710dc89cffabf71e000"
         },
         {
           "p": 0,
@@ -1560,7 +1570,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Subtitles - Grain&Gate/Subtitle | Cipher.setting",
-          "h": "666a2b0f11e5c155a47dbffdd4d948e134e6216d6fd8bc0a6293c9236aae3a1c"
+          "h": "0a61543772879581fb76a8be47e0db5f16f2238b51ccdbf0d4a909d63edf48ea"
         },
         {
           "p": 0,
@@ -1575,7 +1585,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/Hooks | Cipher.setting",
-          "h": "05fc6e4baf4c7b368c22de916d0057e8622e98aecc9b4043db3e488b0a94ee33"
+          "h": "f6bec9b8077fbd43b26d2e9b271717a4644fd57ce9f93fc0ab586ee7b78b6f96"
         },
         {
           "p": 0,
@@ -1585,7 +1595,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/L3rds | Cipher.setting",
-          "h": "1c0abb1461f97723cf6db2a7d4824e76226da2d5886726c440e1ec849a21de08"
+          "h": "7ac98f61201348ef64c5fe4a83d29c3a8ea4c19c1d95503f326c36a629db6441"
         },
         {
           "p": 0,
@@ -1605,7 +1615,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/MultiText | Cipher.setting",
-          "h": "e9250aff305a030765dde5676879ab9f5cf78b2d7ff72dd11f3fba8f7474d28c"
+          "h": "b81b8585d9338832ef820d9eb13fa7ad5087168a8e3f6b3f3645a67e9738b0de"
         },
         {
           "p": 0,
@@ -1620,7 +1630,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/Text | Cipher.setting",
-          "h": "c6a31a85ea00a891ab21efd820dbb22c938cd589e146630cfc0628c74e15b9bd"
+          "h": "95f102545d262bbf531aeb6d9d7a623723812b26d2ccdd4da9d6037bf0238b0e"
         },
         {
           "p": 0,
@@ -1646,8 +1656,12 @@
         "Scramble",
         "Word Pop Subtitle"
       ],
-      "notes": "Subtitle | Cipher gets a new Caption Style dropdown: 30 one-pick styles that set the look and the animation together (Hormozi Pop, Beast Slam, Karaoke, Highlighter, Neon Glow, Cinematic, Typewriter, Bubble Bounce and more), 12 hook-style caption looks with mixed fonts and sizes per line, and 25 more caption looks including caption boxes (Black, White, Yellow, Pill, Glass), Green and Red Pop, Kicker, Podcast, Serif, Handwritten, Neon and Hollow. MultiText | Cipher and Hooks | Cipher: masks now work per text line instead of masking every line, and the Distribute and Design sections are reorganised into tidy sub-sections. Restart Resolve after updating.",
+      "notes": "Subtitle | Cipher 1.08: no 3D, picture preset cards with a Social / Clean / Box & Glow / Hooks switch, faster buttons. L3rds | Cipher 2.08 sport lower thirds on the MultiText engine with Cipher Shapes. MultiText 15 and Hooks tidy. Text | Cipher 63. Adds the Credits engine (GG_CreditCore) so projects with credits open everywhere. Restart Resolve after updating.",
       "history": [
+        {
+          "v": "1.12",
+          "note": "Subtitle | Cipher 1.08: no 3D, picture preset cards with a Social / Clean / Box & Glow / Hooks switch, faster buttons. L3rds | Cipher 2.08 sport lower thirds on the MultiText engine with Cipher Shapes. MultiText 15 and Hooks tidy. Text | Cipher 63. Adds the Credits engine (GG_CreditCore) so projects with credits open everywhere. Restart Resolve after updating."
+        },
         {
           "v": "1.11",
           "note": "Subtitle | Cipher gets a new Caption Style dropdown: 30 one-pick styles that set the look and the animation together (Hormozi Pop, Beast Slam, Karaoke, Highlighter, Neon Glow, Cinematic, Typewriter, Bubble Bounce and more), 12 hook-style caption looks with mixed fonts and sizes per line, and 25 more caption looks including caption boxes (Black, White, Yellow, Pill, Glass), Green and Red Pop, Kicker, Podcast, Serif, Handwritten, Neon and Hollow. MultiText | Cipher and Hooks | Cipher: masks now work per text line instead of masking every line, and the Distribute and Design sections are reorganised into tidy sub-sections. Restart Resolve after updating."
@@ -1675,10 +1689,6 @@
         {
           "v": "1.5",
           "note": "Subtitle | Cipher 1.01: the Text box is full size like Text | Cipher and you can type in it when the title sits on a video track. New drops now come in with Fade and Rise motion and Word Sync on."
-        },
-        {
-          "v": "1.4",
-          "note": "New: Subtitle | Cipher. Put it on a subtitle track and every caption gets the Text | Cipher look and motion: same Text, Style and Motion tabs, a Caption Box, Line Length wrapping and Word Sync so words land one by one across each caption."
         }
       ]
     },
@@ -3126,7 +3136,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-12-08T00:05:32.483012Z",
+  "updatedAt": "2026-12-08T01:08:19.590331Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
