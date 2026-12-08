@@ -245,10 +245,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.13",
-      "size": 33936317,
-      "sha256": "1265854b83d1b8fb614d5c7a54ba70308c2911078ba93ad12eb77a2e26beb8b0",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/color-tools-1.13.zip",
+      "version": "1.14",
+      "size": 33936340,
+      "sha256": "532dfadec1b72668efb47ebab62254b3f194324cc1d7319d1b6a39e653b3bbea",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/color-tools-1.14.zip",
       "files": [
         {
           "p": 1,
@@ -433,15 +433,19 @@
         {
           "p": 0,
           "f": "Grain&Gate/Color Tools | Grain&Gate/Grade | G&G.setting",
-          "h": "508289984c3e21defafdef1d6d04443776ede6215d5106a69abbe807546748dd"
+          "h": "4fb3fd9aba6f11c3e64040d78dbeb607ec609322160f90b996cada5d41c60d2b"
         }
       ],
-      "notes": "Carries the latest Sleuth tracking engine, so updating Chroma never puts an older Sleuth engine back.",
+      "notes": "Grade: diffusion now spreads the same on vertical and square timelines as on 16:9.",
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/color-tools-line-1125.png",
       "tools": [
         "Grade"
       ],
       "history": [
+        {
+          "v": "1.14",
+          "note": "Grade: diffusion now spreads the same on vertical and square timelines as on 16:9."
+        },
         {
           "v": "1.13",
           "note": "Carries the latest Sleuth tracking engine, so updating Chroma never puts an older Sleuth engine back."
@@ -468,10 +472,6 @@
         },
         {
           "v": "1.7",
-          "note": "Grade presets load again on Resolve 21.2: pick a preset, then press Load. Saves keep five backups and your own list comes back after each update."
-        },
-        {
-          "v": "1.6",
           "note": "Grade presets load again on Resolve 21.2: pick a preset, then press Load. Saves keep five backups and your own list comes back after each update."
         }
       ]
@@ -3140,7 +3140,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-12-08T01:11:00.753178Z",
+  "updatedAt": "2026-12-08T01:14:04.863353Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
