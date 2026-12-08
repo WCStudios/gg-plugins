@@ -1300,10 +1300,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.5",
-      "size": 763881,
-      "sha256": "cb03d747dcf639737d81d579782e0a68eb65f3f3ebfce7cee907d5a44a78c1f4",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/trace-1.5.zip",
+      "version": "1.6",
+      "size": 895327,
+      "sha256": "e538a852b0239c21be75d98649135670f8e132ee74e48e9b0bf2ce536de8e446",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/trace-1.6.zip",
       "files": [
         {
           "p": 1,
@@ -1313,7 +1313,7 @@
         {
           "p": 1,
           "f": "GG_Trace3D.fuse",
-          "h": "ed8397881c331593834d058ceddd192acdf1484ca5d161518eb6f1652008f04e"
+          "h": "ef5a8aeba78eb0feffd041014415b24e6c1f9a646afc198f4941c63fd3cca1f9"
         },
         {
           "p": 0,
@@ -1323,15 +1323,19 @@
         {
           "p": 0,
           "f": "Grain&Gate/Trace | Grain&Gate/Trace | G&G.setting",
-          "h": "571ec9e93e5f626976c825da54d0877f492cd93aff2427532f43a1e1387ec7ca"
+          "h": "542e09bd5592485e4e4d30c4103ecf1731f5c81043f0d19c63ea2ad531552808"
         }
       ],
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/trace-line-1125.png",
       "tools": [
         "Trace"
       ],
-      "notes": "Trace 2.03: 2D and 3D in one effect with Style, Camera, Motion and Effects tabs, Image Plane, Section boxes and one Animate control. Restart Resolve after updating.",
+      "notes": "Trace 2.04: blocks, floor and orbit moves, mid pose, debris and the clip finder.",
       "history": [
+        {
+          "v": "1.6",
+          "note": "Trace 2.04: blocks, floor and orbit moves, mid pose, debris and the clip finder."
+        },
         {
           "v": "1.5",
           "note": "Trace 2.03: 2D and 3D in one effect with Style, Camera, Motion and Effects tabs, Image Plane, Section boxes and one Animate control. Restart Resolve after updating."
@@ -3136,7 +3140,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-12-08T01:08:19.590331Z",
+  "updatedAt": "2026-12-08T01:11:00.753178Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
