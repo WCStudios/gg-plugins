@@ -15,10 +15,10 @@
       "subfolder": null,
       "arch": "arm64",
       "bundleId": "co.wcstudios.edtlb",
-      "version": "1.0.346",
-      "size": 190060173,
-      "sha256": "fe1ea49b62577e6adfb3ef5365d7be4b15200b6e24dc2691812084fa340eff4b",
-      "url": "https://github.com/WCStudios/gg-plugins/releases/download/app-edtlb/edtlb-1.0.346.zip",
+      "version": "1.0.347",
+      "size": 190102419,
+      "sha256": "d111bc2ffb707ddb4c6b447ad7daf47492d3ab7d3da77fc5a9955b4a0c15f51f",
+      "url": "https://github.com/WCStudios/gg-plugins/releases/download/app-edtlb/edtlb-1.0.347.zip",
       "icon": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/icons/edtlb.png",
       "tagline": "DaVinci Resolve companion",
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/edtlb-cover.png"
@@ -3140,7 +3140,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-12-12T19:08:35.244060Z",
+  "updatedAt": "2026-12-12T21:09:24.843163Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
