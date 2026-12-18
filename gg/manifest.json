@@ -1218,10 +1218,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.6",
-      "size": 358789,
-      "sha256": "91cccc01b7b92ef21041686d41d4e246d62c292603109cae456482c3ba0a07d5",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/sleuth-1.6.zip",
+      "version": "1.7",
+      "size": 364177,
+      "sha256": "d8ccd1903ea9553df3d8ef1ab4fa8dfedbfcfd702bc45ea2fa50f46f1bfa9991",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/sleuth-1.7.zip",
       "files": [
         {
           "p": 1,
@@ -1231,7 +1231,7 @@
         {
           "p": 1,
           "f": "GG_TrackerLab.fuse",
-          "h": "f8778062219928d292968b833df69effe2572c6a1747c8d7314f5288ea61bd97"
+          "h": "fc3df929e226460e992612fda3a7dbf49033817d2a1184d716870d4186f41c6e"
         },
         {
           "p": 0,
@@ -1251,7 +1251,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Sleuth | Grain&Gate/Tracker | Sleuth.setting",
-          "h": "546af82b1bbedc151222cd9d870bda41297491ee4a4d1402169f9f96ff294793"
+          "h": "70a217f6d7993d78919d3ff1e3b9e59fce76b3d81588af9b9bb7c0b14ce99f48"
         }
       ],
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/sleuth-line.png",
@@ -1259,8 +1259,12 @@
         "Tracker",
         "Blob Track"
       ],
-      "notes": "Tracker 2.34: Patch keeps the source size, follows turns and regrains, and the Patch overlay comes from the widget. New: Blob Track. Restart Resolve after updating.",
+      "notes": "Sleuth 2.36: layers, more than one patch per shot, and the fix for the crash when drawing a patch. Restart Resolve after updating.",
       "history": [
+        {
+          "v": "1.7",
+          "note": "Sleuth 2.36: layers, more than one patch per shot, and the fix for the crash when drawing a patch. Restart Resolve after updating."
+        },
         {
           "v": "1.6",
           "note": "Tracker 2.34: Patch keeps the source size, follows turns and regrains, and the Patch overlay comes from the widget. New: Blob Track. Restart Resolve after updating."
@@ -3148,7 +3152,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-12-18T02:46:58.040669Z",
+  "updatedAt": "2026-12-18T02:48:14.375103Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
