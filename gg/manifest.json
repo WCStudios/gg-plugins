@@ -1629,12 +1629,7 @@
         "L3rds",
         "MultiText",
         "Lists",
-        "Titles",
-        "Subtitle",
-        "Hooks",
-        "Counter",
-        "Scramble",
-        "Word Pop Subtitle"
+        "Subtitle"
       ],
       "notes": "Subtitle | Cipher 2.00 (leaner, auto size, word timing). MultiText 17: All In, All In + Out and All Out for every text at once, and All Text Layers to copy font, size, color, spacing, alignment or case to every text. Lists with 12 rows. New motion presets: Slam, Slice Out, Swap Word, Type Wall. Hooks, Titles, Counter, Scramble, the L3rds Lab presets and Word Pop Subtitle are retired. Restart Resolve after updating.",
       "history": [
@@ -3119,7 +3114,8 @@
         }
       ],
       "tools": [
-        "Morph Layer",
+        "Step Layer",
+        "Step",
         "Morph"
       ],
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
@@ -3187,10 +3183,15 @@
           "v": "1.0",
           "note": "Refract 1.11: prism lens FX as a layer or on a clip, with drop-and-go presets. Restart Resolve after updating."
         }
-      ]
+      ],
+      "tools": [
+        "Prism Layer",
+        "Prism"
+      ],
+      "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/refract-line-1217.png"
     }
   ],
-  "updatedAt": "2026-12-18T02:57:10.012154Z",
+  "updatedAt": "2026-12-18T02:58:38.614282Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
