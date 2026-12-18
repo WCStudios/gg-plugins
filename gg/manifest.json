@@ -502,10 +502,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.7",
-      "size": 59742664,
-      "sha256": "1c498c39421b689b53fe200c1d742d10ed2b56e2cfc1a99aeff9ad3c0de14fd5",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/utilities-1.7.zip",
+      "version": "1.8",
+      "size": 59727164,
+      "sha256": "95729925388bde8c39719bc9a2f33e63cd9786a2d9e4108be2dd1f00187b06b4",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/utilities-1.8.zip",
       "files": [
         {
           "p": 2,
@@ -516,6 +516,11 @@
           "p": 2,
           "f": "GG_AnimatePro2.fuse",
           "h": "cef15ced7a2ec601398b0fd3115e2e8d82f4527e6e873f76fde76558cd60d556"
+        },
+        {
+          "p": 2,
+          "f": "GG_AnimatePro3.fuse",
+          "h": "0d5b605540926d58309fcb580133905f33e0a1c62084281459844ba5873d8f72"
         },
         {
           "p": 2,
@@ -551,6 +556,11 @@
           "p": 2,
           "f": "GG_MinPlate.fuse",
           "h": "e5cfd1adc8ee14d5d602a0693d8644233452be4822352a672cbffce918afca50"
+        },
+        {
+          "p": 2,
+          "f": "GG_ShapeCore.fuse",
+          "h": "22c8f632c3740c8aa18d3d87e473a90d5d56f4c8dc2eb68f6d6ae6ab06714191"
         },
         {
           "p": 2,
@@ -705,7 +715,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Utilities | Grain&Gate/Animate | G&G.setting",
-          "h": "1e7e9b5c1be06abedd530bb4eaa43ddafab1592855e7189d68d13dbd16da201e"
+          "h": "45908f953986f61877d38eb6b6df5f988b1b46f5af8d22aa0008a2c5c78b7f22"
         },
         {
           "p": 0,
@@ -786,11 +796,6 @@
           "p": 0,
           "f": "Grain&Gate/Utilities | Grain&Gate/Texture | G&G.setting",
           "h": null
-        },
-        {
-          "p": 2,
-          "f": "GG_ShapeCore.fuse",
-          "h": "22c8f632c3740c8aa18d3d87e473a90d5d56f4c8dc2eb68f6d6ae6ab06714191"
         }
       ],
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/utilities-line-1125.png",
@@ -815,8 +820,12 @@
       "requires": [
         "gg-textures"
       ],
-      "notes": "Background Layer Engine 1.17: the Tech pieces and Tech look controls now live on the Tech engine itself instead of copies on the hub, which removes about 185 expressions from every frame. Same controls, same looks. Restart Resolve after updating.",
+      "notes": "Animate 5.00: poses in place of Start and End (each move picks up where the last one left off), hold motions, Shape Reveal and beat timing. Runs on a new engine (GG_AnimatePro3); older clips keep working. Restart Resolve after updating.",
       "history": [
+        {
+          "v": "1.8",
+          "note": "Animate 5.00: poses in place of Start and End (each move picks up where the last one left off), hold motions, Shape Reveal and beat timing. Runs on a new engine (GG_AnimatePro3); older clips keep working. Restart Resolve after updating."
+        },
         {
           "v": "1.7",
           "note": "Background Layer Engine 1.17: the Tech pieces and Tech look controls now live on the Tech engine itself instead of copies on the hub, which removes about 185 expressions from every frame. Same controls, same looks. Restart Resolve after updating."
@@ -3116,7 +3125,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-12-18T02:51:32.166481Z",
+  "updatedAt": "2026-12-18T02:53:15.663360Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
