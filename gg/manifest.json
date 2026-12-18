@@ -1528,10 +1528,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.12",
-      "size": 3207656,
-      "sha256": "5cc95db9e5c925981d404b700d75bed1ddd9c82c746ad57574f5941118ab34de",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/text-tools-1.12.zip",
+      "version": "1.13",
+      "size": 1856901,
+      "sha256": "3a829fdd7d1ee9701170e5c01d8ac6b3f8b3be15d5dd4251bb065d01ad8c2419",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/text-tools-1.13.zip",
       "files": [
         {
           "p": 1,
@@ -1541,7 +1541,7 @@
         {
           "p": 1,
           "f": "GG_CipherCore.fuse",
-          "h": "a0d5326e14f54f52d29cca531ce992d3ef1e694d3076f06d3a762515b6b2fdd7"
+          "h": "a4a5a955d9f609af4f13aa0c04cbff4bbb4a69173e6e528c90aec6dc5c857a7e"
         },
         {
           "p": 1,
@@ -1555,28 +1555,13 @@
         },
         {
           "p": 1,
+          "f": "GG_Presets/Text Lab/Grain & Gate.json",
+          "h": "f5f9efb376d83e4201b13e1ca71be62110d3917a32b3db7775ec65d16675e957"
+        },
+        {
+          "p": 1,
           "f": "GG_TextEngine.fuse",
-          "h": "0f9c01ad842bdcf939a8f0b334d02bb1eccfa27e89d13710dc89cffabf71e000"
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Presets - L3rds Lab/Equalizer | G&G.setting",
-          "h": "f3e919d1356fa2be9027b459b0407f4a89631060e378b4b5e663fb8b8c2469a6"
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Presets - L3rds Lab/Fade In | G&G.setting",
-          "h": "7b657935b4c2b57f0c8832308cb018dafe51da235add243ac6897ee6409c704e"
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Presets - Text Lab/Counter | Text Lab.setting",
-          "h": "fb0d213623ffbd794000b2b51fe381462298f9be00efb506ef24d71300735738"
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Presets - Text Lab/Scramble | Text Lab.setting",
-          "h": "f2a19c3fd7cbaf95b0edda7fee26e17957293e6c37b9a0b1bc3b13a3d0ab26a6"
+          "h": "e556cdedc42a2f6beb57064bf37514260ce248121e72f752d1f90ece85945b98"
         },
         {
           "p": 0,
@@ -1586,22 +1571,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Subtitles - Grain&Gate/Subtitle | Cipher.setting",
-          "h": "0a61543772879581fb76a8be47e0db5f16f2238b51ccdbf0d4a909d63edf48ea"
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Subtitles - Grain&Gate/TA Word Pop Subtitle.setting",
-          "h": "1f72d5e5fecd9c159848407d9a2e0bee50c4a94bc69fb7e59058f0c60567e98a"
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Text Tools | Grain&Gate/Hooks | Cipher.png",
-          "h": null
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Text Tools | Grain&Gate/Hooks | Cipher.setting",
-          "h": "f6bec9b8077fbd43b26d2e9b271717a4644fd57ce9f93fc0ab586ee7b78b6f96"
+          "h": "05b5f57182418990d9ccf8806f515bd6d755d3a851cb9af4fc2f8e694d2db84f"
         },
         {
           "p": 0,
@@ -1611,7 +1581,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/L3rds | Cipher.setting",
-          "h": "7ac98f61201348ef64c5fe4a83d29c3a8ea4c19c1d95503f326c36a629db6441"
+          "h": "39bcf5c2e435da08682558c88e6ce18ca4edf55dc6ab50a97560a6a8fbcbeedf"
         },
         {
           "p": 0,
@@ -1621,7 +1591,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/Lists | Cipher.setting",
-          "h": "c6d94bffb9cd32f27ce0bc9b7f366bd10bc56454d1de706179e34ed0d5b3dfd1"
+          "h": "ee0a0308567cb82bf9259e9444123246027e7fccfcf6e4fb0b6a41e62cd670ae"
         },
         {
           "p": 0,
@@ -1631,12 +1601,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/MultiText | Cipher.setting",
-          "h": "b81b8585d9338832ef820d9eb13fa7ad5087168a8e3f6b3f3645a67e9738b0de"
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Text Tools | Grain&Gate/Text Lab Presets/Grain & Gate.json",
-          "h": "f1a1d3f37cca4cb19ea086056b1d5df64c76ce71d5a7c7ed3fc1033fa1229747"
+          "h": "eb809c1c8bbfe649e212ed0dea60cf2e7be9885c85e56993cfb59ccc788240c0"
         },
         {
           "p": 0,
@@ -1646,17 +1611,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/Text | Cipher.setting",
-          "h": "95f102545d262bbf531aeb6d9d7a623723812b26d2ccdd4da9d6037bf0238b0e"
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Text Tools | Grain&Gate/Titles | Cipher.png",
-          "h": null
-        },
-        {
-          "p": 0,
-          "f": "Grain&Gate/Text Tools | Grain&Gate/Titles | Cipher.setting",
-          "h": "60bdcd69856680224f35f410c93cf43b35fd66c59135f8aec613ae2995905c75"
+          "h": "5a1bcec9d42a57474cdb8f9d27ab95897e33e64b04273e9ca9039ebea2250c88"
         }
       ],
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/text-tools-line.png",
@@ -1672,8 +1627,12 @@
         "Scramble",
         "Word Pop Subtitle"
       ],
-      "notes": "Subtitle | Cipher 1.08: no 3D, picture preset cards with a Social / Clean / Box & Glow / Hooks switch, faster buttons. L3rds | Cipher 2.08 sport lower thirds on the MultiText engine with Cipher Shapes. MultiText 15 and Hooks tidy. Text | Cipher 63. Adds the Credits engine (GG_CreditCore) so projects with credits open everywhere. Restart Resolve after updating.",
+      "notes": "Subtitle | Cipher 2.00 (leaner, auto size, word timing). MultiText 17: All In, All In + Out and All Out for every text at once, and All Text Layers to copy font, size, color, spacing, alignment or case to every text. Lists with 12 rows. New motion presets: Slam, Slice Out, Swap Word, Type Wall. Hooks, Titles, Counter, Scramble, the L3rds Lab presets and Word Pop Subtitle are retired. Restart Resolve after updating.",
       "history": [
+        {
+          "v": "1.13",
+          "note": "Subtitle | Cipher 2.00 (leaner, auto size, word timing). MultiText 17: All In, All In + Out and All Out for every text at once, and All Text Layers to copy font, size, color, spacing, alignment or case to every text. Lists with 12 rows. New motion presets: Slam, Slice Out, Swap Word, Type Wall. Hooks, Titles, Counter, Scramble, the L3rds Lab presets and Word Pop Subtitle are retired. Restart Resolve after updating."
+        },
         {
           "v": "1.12",
           "note": "Subtitle | Cipher 1.08: no 3D, picture preset cards with a Social / Clean / Box & Glow / Hooks switch, faster buttons. L3rds | Cipher 2.08 sport lower thirds on the MultiText engine with Cipher Shapes. MultiText 15 and Hooks tidy. Text | Cipher 63. Adds the Credits engine (GG_CreditCore) so projects with credits open everywhere. Restart Resolve after updating."
@@ -1701,10 +1660,6 @@
         {
           "v": "1.6",
           "note": "Subtitle | Cipher 1.02: 14 caption presets on the Motion page (Word Pop, Word Rise, Letter Build, Full Line, Karaoke, Highlight, Blur In, Glow In, Stop Motion, Typewriter, Slam, Tracking In, Bounce Drop, Decode). Animation Speed now speeds up or slows down every move and sits under Anim Length. Write On Words and Show Speaker are hidden."
-        },
-        {
-          "v": "1.5",
-          "note": "Subtitle | Cipher 1.01: the Text box is full size like Text | Cipher and you can type in it when the title sits on a video track. New drops now come in with Fade and Rise motion and Word Sync on."
         }
       ]
     },
@@ -3161,7 +3116,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-12-18T02:49:49.287989Z",
+  "updatedAt": "2026-12-18T02:51:32.166481Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
