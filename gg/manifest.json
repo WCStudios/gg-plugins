@@ -3123,9 +3123,74 @@
         "Morph"
       ],
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
+    },
+    {
+      "id": "refract",
+      "name": "Refract | G&G",
+      "description": "Prism lens FX: splits, streaks and glass looks as a layer or on a clip.",
+      "kind": "Plugins",
+      "category": "Refract",
+      "target": null,
+      "parts": [
+        {
+          "path": "Templates",
+          "target": "edit-effect",
+          "scope": "system"
+        },
+        {
+          "path": "Generators",
+          "target": "edit-generator",
+          "scope": "system"
+        },
+        {
+          "path": "Fuses",
+          "target": "fuse",
+          "scope": "user"
+        }
+      ],
+      "scope": "system",
+      "subfolder": null,
+      "version": "1.0",
+      "size": 673053,
+      "sha256": "207c7bd50ff5c56c74fd22660b3035348eef55fb6d9a400fef4e088bb242dea3",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/refract-1.0.zip",
+      "files": [
+        {
+          "p": 2,
+          "f": "GG_Refract.fuse",
+          "h": "096266b3cd37bb52c3a0336831c022481332bf63352cc752aca6d133f7457171"
+        },
+        {
+          "p": 1,
+          "f": "Grain&Gate/Refract | Grain&Gate/Prism Layer | Refract.png",
+          "h": null
+        },
+        {
+          "p": 1,
+          "f": "Grain&Gate/Refract | Grain&Gate/Prism Layer | Refract.setting",
+          "h": "e3fc8879262aa2089dbef216d9e22156d50b0ad1b3592fe1f7005089c98f129a"
+        },
+        {
+          "p": 0,
+          "f": "Grain&Gate/Refract | Grain&Gate/Prism | Refract.png",
+          "h": null
+        },
+        {
+          "p": 0,
+          "f": "Grain&Gate/Refract | Grain&Gate/Prism | Refract.setting",
+          "h": "7f69808e68a4a20f18ac0571f810c34f7bfa4c58f19df047c66ec2ee7d65957c"
+        }
+      ],
+      "notes": "Refract 1.11: prism lens FX as a layer or on a clip, with drop-and-go presets. Restart Resolve after updating.",
+      "history": [
+        {
+          "v": "1.0",
+          "note": "Refract 1.11: prism lens FX as a layer or on a clip, with drop-and-go presets. Restart Resolve after updating."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-18T02:55:11.335876Z",
+  "updatedAt": "2026-12-18T02:57:10.012154Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
