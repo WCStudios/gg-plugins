@@ -3103,10 +3103,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.1",
-      "size": 1692026,
-      "sha256": "c5fad59f60489a671fe8e446c77f15304ce44e93afe5901a871191ee2ee34874",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/flux-1.1.zip",
+      "version": "1.2",
+      "size": 1278523,
+      "sha256": "22721bb5afff1b271d8a92bb08091478e05a8676c92c4d2abba644d7267bff1b",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/flux-1.2.zip",
       "files": [
         {
           "p": 2,
@@ -3116,26 +3116,35 @@
         {
           "p": 2,
           "f": "GG_FluxStudio.fuse",
-          "h": "880b92daec1d9c873485523efd56bc9177f49e992b73a83ca9174b5fc1cd2c19"
+          "h": "9873f58f50878cc3ffbb3beb47d87077234baac3dd8766b04b586b999aad6ec0"
         },
         {
           "p": 2,
           "f": "GG_FluxTextEngine.fuse",
-          "h": "14dad52cec1306736e1f52f81d924c6ecc5a107c005d877268988f4520b6d8f9"
+          "h": "6c789f774931df3c653e7d472b13d42279868bfed53bb14920caac9abe82383d"
         },
         {
           "p": 1,
-          "f": "Grain&Gate/Flux | Grain&Gate/Morph Layer | Flux.setting",
-          "h": "9e4cc7db01a9fcddceb9b113c7c5f58f585440835127275eaecd275528558dee"
+          "f": "Grain&Gate/Flux | Grain&Gate/Step Layer | Flux.setting",
+          "h": "f1b9015d4543ad08b271fbfdcd550e284f20db710168d6c767ecdff97d9a03bc"
         },
         {
           "p": 0,
           "f": "Grain&Gate/Flux | Grain&Gate/Morph | Flux.setting",
-          "h": "65d68b38f940134302a317aecb7841d43042022cb0c6cdc969ff752c767939bc"
+          "h": "f655bcf3dcbab4618af714bb699dcfc2b353614ee98eeadf6c04d363d80465a3"
+        },
+        {
+          "p": 0,
+          "f": "Grain&Gate/Flux | Grain&Gate/Step | Flux.setting",
+          "h": "c539d25364381880f095fe449f4c11b31812a6556ecd887c85d2ecc81eaac14e"
         }
       ],
-      "notes": "Flux Studio: Text and Element objects inside the morph (text follows shapes and pieces), Blocks and Sequence presets on picture cards, and opt-in Live marker timing. Restart Resolve after updating.",
+      "notes": "New Step Layer | Flux and Step | Flux: one morph per layer, Start From Previous picks up where the last layer ended, and they load far faster. Morph | Flux inspector reorganized with live marker timing on by default. Morph Layer | Flux is retired. Restart Resolve after updating.",
       "history": [
+        {
+          "v": "1.2",
+          "note": "New Step Layer | Flux and Step | Flux: one morph per layer, Start From Previous picks up where the last layer ended, and they load far faster. Morph | Flux inspector reorganized with live marker timing on by default. Morph Layer | Flux is retired. Restart Resolve after updating."
+        },
         {
           "v": "1.1",
           "note": "Flux Studio: Text and Element objects inside the morph (text follows shapes and pieces), Blocks and Sequence presets on picture cards, and opt-in Live marker timing. Restart Resolve after updating."
@@ -3152,7 +3161,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-12-18T02:48:14.375103Z",
+  "updatedAt": "2026-12-18T02:49:49.287989Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
