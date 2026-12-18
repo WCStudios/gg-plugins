@@ -1071,10 +1071,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.6",
-      "size": 291703,
-      "sha256": "b74b2b449759c3b8f56dbeb02fa72e101a2fc993e65398652fea2156c461dd30",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.6.zip",
+      "version": "1.7",
+      "size": 294673,
+      "sha256": "778f874509405e1d979b4fdb325d6c97e5a4031e316bf98b4f2e3ebbebb32164",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.7.zip",
       "files": [
         {
           "p": 2,
@@ -1094,7 +1094,7 @@
         {
           "p": 2,
           "f": "GG_ShiftFX.fuse",
-          "h": "0e2f3aae9fcf85a921ca554ecca15b8dea1cd89578b09b20461d5f12ea623f1d"
+          "h": "ff7853ce1820b927e464f7536191f72299eb75312cccd1a8702244ff4e38f24e"
         },
         {
           "p": 0,
@@ -1162,11 +1162,15 @@
         "Transition Layer",
         "Shift Lab"
       ],
-      "notes": "Adds the Shift Core engine (GG_ShiftCore) so projects made with the Shift Core test open on every Mac. Restart Resolve after updating.",
+      "notes": "Transition Layer: Slash, Chevron and Ring wipes and a Beat Timing section. Restart Resolve after updating.",
       "requires": [
         "gg-film-burns"
       ],
       "history": [
+        {
+          "v": "1.7",
+          "note": "Transition Layer: Slash, Chevron and Ring wipes and a Beat Timing section. Restart Resolve after updating."
+        },
         {
           "v": "1.6",
           "note": "Adds the Shift Core engine (GG_ShiftCore) so projects made with the Shift Core test open on every Mac. Restart Resolve after updating."
@@ -3144,7 +3148,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
     }
   ],
-  "updatedAt": "2026-12-18T02:44:37.608058Z",
+  "updatedAt": "2026-12-18T02:46:58.040669Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
