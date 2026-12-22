@@ -2953,10 +2953,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.5",
-      "size": 450280,
-      "sha256": "5f40b02ad4a81c515a0ca2984e01a114d02189891b6bffc92e1e88fb3fed2cc4",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/afterlight-1.5.zip",
+      "version": "1.6",
+      "size": 519532,
+      "sha256": "6ef8865cff1594a636602cb23e878c8d66619aca8f46827de96ac46210c19b54",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/afterlight-1.6.zip",
       "files": [
         {
           "p": 1,
@@ -3000,6 +3000,31 @@
         },
         {
           "p": 1,
+          "f": "GG_DayNight.fuse",
+          "h": "9b6d017fe7971c51a3d53691932b356df1cbb932653f8726f2483ebd5797652a"
+        },
+        {
+          "p": 1,
+          "f": "GG_Relight.fuse",
+          "h": "39ac21f6eba11783d9ffeb82502db25f94eb4ea14cb9efb891e56ca55430dead"
+        },
+        {
+          "p": 1,
+          "f": "GG_RelightFlarePreview.fuse",
+          "h": "322ac7d49031e2a42b64b39a296f8678a2aeb842399584a217d3831c1bd5c5f9"
+        },
+        {
+          "p": 1,
+          "f": "GG_RelightPreview.fuse",
+          "h": "e6c6348e9488259418925dfcb820075e67bbac8c30989fa84919f4f172a2b69d"
+        },
+        {
+          "p": 1,
+          "f": "GG_RelightViewCompare.fuse",
+          "h": "14bad349bd7aa1c132d8f1f86d115478711eaea8dcb1115c19ebdbde9fbd8691"
+        },
+        {
+          "p": 1,
           "f": "GG_RelightViewsPreview.fuse",
           "h": "dec34169cff985f1fa010583f29923b3e9f8e99c5b87028b3498c043afa3a42b"
         },
@@ -3018,8 +3043,12 @@
       "tools": [
         "Afterlight"
       ],
-      "notes": "Afterlight presets as picture cards, with camera presets and the latest fixes.",
+      "notes": "Adds the engines older Relight and Day to Night clips use. Restart Resolve after updating.",
       "history": [
+        {
+          "v": "1.6",
+          "note": "Adds the engines older Relight and Day to Night clips use. Restart Resolve after updating."
+        },
         {
           "v": "1.5",
           "note": "Afterlight presets as picture cards, with camera presets and the latest fixes."
@@ -3213,7 +3242,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/refract-line-1217.png"
     }
   ],
-  "updatedAt": "2026-12-22T19:50:33.248739Z",
+  "updatedAt": "2026-12-22T19:51:45.587163Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
