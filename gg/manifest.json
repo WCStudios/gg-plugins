@@ -1559,10 +1559,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.13",
-      "size": 1856901,
-      "sha256": "3a829fdd7d1ee9701170e5c01d8ac6b3f8b3be15d5dd4251bb065d01ad8c2419",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/text-tools-1.13.zip",
+      "version": "1.14",
+      "size": 1932743,
+      "sha256": "f77a0433cf8fa8fe082828c35fd850aa981db99bdc36800880d2f2524e8db233",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/text-tools-1.14.zip",
       "files": [
         {
           "p": 1,
@@ -1587,7 +1587,7 @@
         {
           "p": 1,
           "f": "GG_Presets/Text Lab/Grain & Gate.json",
-          "h": "f5f9efb376d83e4201b13e1ca71be62110d3917a32b3db7775ec65d16675e957"
+          "h": "46071a1f9fb7fb5d55524dcbe010cf8e18293031d89049c846f88e2fc9a500dd"
         },
         {
           "p": 1,
@@ -1602,7 +1602,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Subtitles - Grain&Gate/Subtitle | Cipher.setting",
-          "h": "05b5f57182418990d9ccf8806f515bd6d755d3a851cb9af4fc2f8e694d2db84f"
+          "h": "947a91cb60ca712526d0f8c389895dcfea75a5bd3a40a5874ba6ef6e3e37f619"
         },
         {
           "p": 0,
@@ -1612,7 +1612,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/L3rds | Cipher.setting",
-          "h": "39bcf5c2e435da08682558c88e6ce18ca4edf55dc6ab50a97560a6a8fbcbeedf"
+          "h": "707e6fab189789ca9affa2e958f799919a7ea737a6df42baead7b07405d31a64"
         },
         {
           "p": 0,
@@ -1622,7 +1622,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/Lists | Cipher.setting",
-          "h": "ee0a0308567cb82bf9259e9444123246027e7fccfcf6e4fb0b6a41e62cd670ae"
+          "h": "d053a8305501bbb0973771af700954be4912934af81bb4bc8fc2c7428696c8ac"
         },
         {
           "p": 0,
@@ -1632,7 +1632,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/MultiText | Cipher.setting",
-          "h": "eb809c1c8bbfe649e212ed0dea60cf2e7be9885c85e56993cfb59ccc788240c0"
+          "h": "9956280cf37c606084c6f0431db45645229385160b5f4d068e4b0b413c730898"
         },
         {
           "p": 0,
@@ -1642,7 +1642,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/Text | Cipher.setting",
-          "h": "5a1bcec9d42a57474cdb8f9d27ab95897e33e64b04273e9ca9039ebea2250c88"
+          "h": "7a6cc0f3d13765e759a9202caad0cb4623734744785ab69ba4488c618f70b653"
         }
       ],
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/text-tools-line.png",
@@ -1653,8 +1653,12 @@
         "Lists",
         "Subtitle"
       ],
-      "notes": "Subtitle | Cipher 2.00 (leaner, auto size, word timing). MultiText 17: All In, All In + Out and All Out for every text at once, and All Text Layers to copy font, size, color, spacing, alignment or case to every text. Lists with 12 rows. New motion presets: Slam, Slice Out, Swap Word, Type Wall. Hooks, Titles, Counter, Scramble, the L3rds Lab presets and Word Pop Subtitle are retired. Restart Resolve after updating.",
+      "notes": "L3rds: eight clean lower thirds and a Clean | Sport switch. Client Style dropdown on L3rds, MultiText, Subtitle and Lists. Drop a fresh title to see the new controls.",
       "history": [
+        {
+          "v": "1.14",
+          "note": "L3rds: eight clean lower thirds and a Clean | Sport switch. Client Style dropdown on L3rds, MultiText, Subtitle and Lists. Drop a fresh title to see the new controls."
+        },
         {
           "v": "1.13",
           "note": "Subtitle | Cipher 2.00 (leaner, auto size, word timing). MultiText 17: All In, All In + Out and All Out for every text at once, and All Text Layers to copy font, size, color, spacing, alignment or case to every text. Lists with 12 rows. New motion presets: Slam, Slice Out, Swap Word, Type Wall. Hooks, Titles, Counter, Scramble, the L3rds Lab presets and Word Pop Subtitle are retired. Restart Resolve after updating."
@@ -1682,10 +1686,6 @@
         {
           "v": "1.7",
           "note": "Subtitle | Cipher 1.03: new defaults, Anim Length 12 and Animation Speed 8. Includes the 1.02 caption presets on the Motion page."
-        },
-        {
-          "v": "1.6",
-          "note": "Subtitle | Cipher 1.02: 14 caption presets on the Motion page (Word Pop, Word Rise, Letter Build, Full Line, Karaoke, Highlight, Blur In, Glow In, Stop Motion, Typewriter, Slam, Tracking In, Bounce Drop, Decode). Animation Speed now speeds up or slows down every move and sits under Anim Length. Write On Words and Show Speaker are hidden."
         }
       ]
     },
@@ -3242,7 +3242,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/refract-line-1217.png"
     }
   ],
-  "updatedAt": "2026-12-22T19:51:45.587163Z",
+  "updatedAt": "2026-12-22T20:37:41.825479Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
