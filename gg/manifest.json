@@ -1093,11 +1093,16 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.7",
-      "size": 294673,
-      "sha256": "778f874509405e1d979b4fdb325d6c97e5a4031e316bf98b4f2e3ebbebb32164",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.7.zip",
+      "version": "1.8",
+      "size": 304541,
+      "sha256": "36a4c832062f5e1110ab134f62faf850cbb7ed55850969dadcb40f813729fcab",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.8.zip",
       "files": [
+        {
+          "p": 2,
+          "f": "GG_CropClose.fuse",
+          "h": "0773d32e4e43358f13b4036f39e2cf3aebd6489f6a6f779559f1a36bfb382f80"
+        },
         {
           "p": 2,
           "f": "GG_GlitchTL.fuse",
@@ -1184,11 +1189,15 @@
         "Transition Layer",
         "Shift Lab"
       ],
-      "notes": "Transition Layer: Slash, Chevron and Ring wipes and a Beat Timing section. Restart Resolve after updating.",
+      "notes": "Adds the engine older Crop Close clips use (GG_CropClose). Restart Resolve after updating.",
       "requires": [
         "gg-film-burns"
       ],
       "history": [
+        {
+          "v": "1.8",
+          "note": "Adds the engine older Crop Close clips use (GG_CropClose). Restart Resolve after updating."
+        },
         {
           "v": "1.7",
           "note": "Transition Layer: Slash, Chevron and Ring wipes and a Beat Timing section. Restart Resolve after updating."
@@ -3204,7 +3213,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/refract-line-1217.png"
     }
   ],
-  "updatedAt": "2026-12-22T19:48:54.789699Z",
+  "updatedAt": "2026-12-22T19:50:33.248739Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
