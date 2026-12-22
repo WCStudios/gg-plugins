@@ -1559,10 +1559,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.15",
-      "size": 1933368,
-      "sha256": "e023c2b1f70593cd4a44ac9b56ed84ecd5d915539b3fb1cf98a5147cf35c0b83",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/text-tools-1.15.zip",
+      "version": "1.16",
+      "size": 1957584,
+      "sha256": "66eeaa44a57f72f1ea96e24cf9dfef8cefa58c731d204de08f38e5c7b47806cd",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/text-tools-1.16.zip",
       "files": [
         {
           "p": 1,
@@ -1602,7 +1602,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Subtitles - Grain&Gate/Subtitle | Cipher.setting",
-          "h": "1d8ffb69b372360676ab18e858124d24c253fe99c5db14faa9d1d979f812ccf8"
+          "h": "be628bf43d95cc48e1e8b8cfd55c1fe3966b1125bb134c6363575723857efa43"
         },
         {
           "p": 0,
@@ -1612,7 +1612,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/L3rds | Cipher.setting",
-          "h": "ed97cdf3738ca59bcb04286e8211ec5a32c4cd407208d49fe6406430db0516e4"
+          "h": "72608ef946593f3f0a736bbbed1bac1a2cd4d983214da56f7e6bed80ccaac237"
         },
         {
           "p": 0,
@@ -1622,7 +1622,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/Lists | Cipher.setting",
-          "h": "ee50cac374fab0165984630e1672dd542ca665393e4254a659e45191f6d7e65a"
+          "h": "01fcfccfb3f9b29b8945736a1db270bee1913106ac5466fbb5e75d145f890ce8"
         },
         {
           "p": 0,
@@ -1632,7 +1632,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/MultiText | Cipher.setting",
-          "h": "80e923ca994dbbd43673fb0cb5499e74454f469dd97d422098cfeb779182cb07"
+          "h": "dc971015920e4ead78c5059df5d0207ba28f5a509a9bb17cff7caece15561f25"
         },
         {
           "p": 0,
@@ -1642,7 +1642,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Text Tools | Grain&Gate/Text | Cipher.setting",
-          "h": "7a6cc0f3d13765e759a9202caad0cb4623734744785ab69ba4488c618f70b653"
+          "h": "7ea8abfe38bf5470fb7a818c57f6f563089ea03b5e02e57e3b43b663499116eb"
         }
       ],
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/text-tools-line.png",
@@ -1653,8 +1653,12 @@
         "Lists",
         "Subtitle"
       ],
-      "notes": "Client Style now sits in a Brand Kit toggle inside Presets on L3rds, MultiText, Subtitle and Lists. Drop a fresh title to see it.",
+      "notes": "Copy and Paste Motion rebuilt: carries every motion setting between Text, MultiText, L3rds and Subtitle, with Paste to All Lines. Added to Subtitle and Lists. Presets start closed. Drop a fresh title.",
       "history": [
+        {
+          "v": "1.16",
+          "note": "Copy and Paste Motion rebuilt: carries every motion setting between Text, MultiText, L3rds and Subtitle, with Paste to All Lines. Added to Subtitle and Lists. Presets start closed. Drop a fresh title."
+        },
         {
           "v": "1.15",
           "note": "Client Style now sits in a Brand Kit toggle inside Presets on L3rds, MultiText, Subtitle and Lists. Drop a fresh title to see it."
@@ -1682,10 +1686,6 @@
         {
           "v": "1.9",
           "note": "New: Hooks | Cipher, 14 creative hook layouts (stacked multi-font type) as picture cards on one MultiText layer, with Tidy Up to restack, align and centre the block after you type your own words. Subtitle | Cipher 1.04: caption emphasis looks in the Text page Presets (Emphasis Yellow, Emphasis Cyan, Serif Accent, Emphasis Stack). GG_CipherCore v7 reports each line baseline so Tidy Up keeps words on one row aligned (restart Resolve after updating)."
-        },
-        {
-          "v": "1.8",
-          "note": "Subtitle | Cipher 1.03: new defaults (Anim Length 12, Animation Speed 8), Highlight preset color delay 5, and Word Sync and Caption Box get the big switch like the other sub-toggles. Includes the 1.02 caption presets on the Motion page."
         }
       ]
     },
@@ -3242,7 +3242,7 @@
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/refract-line-1217.png"
     }
   ],
-  "updatedAt": "2026-12-22T20:51:03.014606Z",
+  "updatedAt": "2026-12-22T21:16:29.189528Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
