@@ -479,7 +479,7 @@
     {
       "id": "utilities",
       "name": "Utilities | G&G",
-      "description": "The everyday tools: masks, glows, logos, frames, shapes and shadows.",
+      "description": "The everyday tools: masks, glows, motion blur, logos, frames, shapes and shadows.",
       "kind": "Plugins",
       "category": "Utilities",
       "target": null,
@@ -817,6 +817,7 @@
         "Frames",
         "Logo",
         "Glow",
+        "Motion Blur",
         "Texture",
         "Clips",
         "Background Layer",
@@ -3256,7 +3257,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-22T23:22:36.443503Z",
+  "updatedAt": "2026-12-22T23:24:38.636164Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
