@@ -502,10 +502,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.8",
-      "size": 59727164,
-      "sha256": "95729925388bde8c39719bc9a2f33e63cd9786a2d9e4108be2dd1f00187b06b4",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/utilities-1.8.zip",
+      "version": "1.9",
+      "size": 59861891,
+      "sha256": "730d7772a5cef2e81e050072d0b69ca0a77b3d1db2baa3827017e15631242f6e",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/utilities-1.9.zip",
       "files": [
         {
           "p": 2,
@@ -575,7 +575,7 @@
         {
           "p": 2,
           "f": "GG_UtilityCore.fuse",
-          "h": "933ccdf65d57b5737739caddf7011ea36557ed9363d41d327249794fde28160b"
+          "h": "b747e0578c7856dddc98fbabd101686c2e544038f4cf176f7edfa0209a14d99b"
         },
         {
           "p": 1,
@@ -789,6 +789,16 @@
         },
         {
           "p": 0,
+          "f": "Grain&Gate/Utilities | Grain&Gate/Motion Blur | G&G.png",
+          "h": null
+        },
+        {
+          "p": 0,
+          "f": "Grain&Gate/Utilities | Grain&Gate/Motion Blur | G&G.setting",
+          "h": "bdb76e9567a7227258beb8211236f3aebd5554a24e74bfd9ab7bc71283e1d4c1"
+        },
+        {
+          "p": 0,
           "f": "Grain&Gate/Utilities | Grain&Gate/Texture | G&G.png",
           "h": null
         },
@@ -820,8 +830,12 @@
       "requires": [
         "gg-textures"
       ],
-      "notes": "Animate 5.00: poses in place of Start and End (each move picks up where the last one left off), hold motions, Shape Reveal and beat timing. Runs on a new engine (GG_AnimatePro3); older clips keep working. Restart Resolve after updating.",
+      "notes": "New: Motion Blur. Reads how the camera moves and blurs along that exact path (zoom, pan, roll, orbit), with clean cuts and no swirling. Zoom, Pan, Orbit and Spin can also be set by hand. Restart Resolve after updating.",
       "history": [
+        {
+          "v": "1.9",
+          "note": "New: Motion Blur. Reads how the camera moves and blurs along that exact path (zoom, pan, roll, orbit), with clean cuts and no swirling. Zoom, Pan, Orbit and Spin can also be set by hand. Restart Resolve after updating."
+        },
         {
           "v": "1.8",
           "note": "Animate 5.00: poses in place of Start and End (each move picks up where the last one left off), hold motions, Shape Reveal and beat timing. Runs on a new engine (GG_AnimatePro3); older clips keep working. Restart Resolve after updating."
@@ -849,10 +863,6 @@
         {
           "v": "1.2",
           "note": "New names. Generators end in Layer (Background Layer, Draw On Layer, Mask Layer, Shadow Layer, Shape Layer) and effects are one word (Animate, Clips, Cutout, Frames, Glow, Logo, Mask, Texture). Power Window is retired. The old names are removed on update."
-        },
-        {
-          "v": "1.1",
-          "note": "Stabilization works again with this effect on in Resolve 21.2. Restart Resolve after updating."
         }
       ]
     },
@@ -3246,7 +3256,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-22T23:05:35.881101Z",
+  "updatedAt": "2026-12-22T23:22:36.443503Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
