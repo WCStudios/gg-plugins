@@ -3169,8 +3169,8 @@
         "Step",
         "Morph"
       ],
-      "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1222.png",
-      "art": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/art/flux-1222.jpg",
+      "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1222b.png",
+      "art": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/art/flux-1222b.jpg",
       "tint": "#E46BE8"
     },
     {
@@ -3246,7 +3246,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-22T22:59:31.154869Z",
+  "updatedAt": "2026-12-22T23:02:13.209642Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
