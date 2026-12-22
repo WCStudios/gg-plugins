@@ -3169,7 +3169,9 @@
         "Step",
         "Morph"
       ],
-      "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1127.png"
+      "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/flux-line-1222.png",
+      "art": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/art/flux-1222.jpg",
+      "tint": "#E46BE8"
     },
     {
       "id": "refract",
@@ -3239,10 +3241,12 @@
         "Prism Layer",
         "Prism"
       ],
-      "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/refract-line-1217.png"
+      "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/refract-line-1222.png",
+      "art": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/art/refract-1222.jpg",
+      "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-22T21:16:29.189528Z",
+  "updatedAt": "2026-12-22T21:24:38.313176Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
