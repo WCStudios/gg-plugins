@@ -1108,10 +1108,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.13",
-      "size": 344423,
-      "sha256": "5b9edefeb51926157fce69dc86dafa93057126fc48148e8c279848022193d683",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.13.zip",
+      "version": "1.14",
+      "size": 346042,
+      "sha256": "9665b16910f3e50fc5f137329f68e842a0cf512544f63df95b1b69e163900fc5",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.14.zip",
       "files": [
         {
           "p": 2,
@@ -1141,7 +1141,7 @@
         {
           "p": 2,
           "f": "GG_ShiftTech.fuse",
-          "h": "3fe891a9672675050c150a2ed4d2ead6a68fc26db6ed7edb277f43c8283abeab"
+          "h": "7a92ff5cb2fccf57536623158b3f371b8ba3397a1e9ef97c5bdc4d7ca133eaf5"
         },
         {
           "p": 0,
@@ -1219,11 +1219,15 @@
         "Transition Layer",
         "Shift Lab"
       ],
-      "notes": "Transition Layer: Shape Wipes start with motion blur off (turn it up under Fine Tune), and Echo has a cleaner layout.",
+      "notes": "Tech: four new moves, Grid, Stack, Strip and Orbit, in place of Jump. Parts inside an effect now open with Show | Hide switches. Restart Resolve after updating.",
       "requires": [
         "gg-film-burns"
       ],
       "history": [
+        {
+          "v": "1.14",
+          "note": "Tech: four new moves, Grid, Stack, Strip and Orbit, in place of Jump. Parts inside an effect now open with Show | Hide switches. Restart Resolve after updating."
+        },
         {
           "v": "1.13",
           "note": "Transition Layer: Shape Wipes start with motion blur off (turn it up under Fine Tune), and Echo has a cleaner layout."
@@ -1251,10 +1255,6 @@
         {
           "v": "1.7",
           "note": "Transition Layer: Slash, Chevron and Ring wipes and a Beat Timing section. Restart Resolve after updating."
-        },
-        {
-          "v": "1.6",
-          "note": "Adds the Shift Core engine (GG_ShiftCore) so projects made with the Shift Core test open on every Mac. Restart Resolve after updating."
         }
       ]
     },
@@ -3276,7 +3276,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-23T05:41:33.431855Z",
+  "updatedAt": "2026-12-23T05:48:11.881089Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
