@@ -1104,10 +1104,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.8",
-      "size": 304541,
-      "sha256": "36a4c832062f5e1110ab134f62faf850cbb7ed55850969dadcb40f813729fcab",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.8.zip",
+      "version": "1.9",
+      "size": 313851,
+      "sha256": "78d59097228ab09b227bcd8556221eadc1f98d8ae219f7f4ba0a2413984fd59f",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.9.zip",
       "files": [
         {
           "p": 2,
@@ -1133,6 +1133,11 @@
           "p": 2,
           "f": "GG_ShiftFX.fuse",
           "h": "ff7853ce1820b927e464f7536191f72299eb75312cccd1a8702244ff4e38f24e"
+        },
+        {
+          "p": 2,
+          "f": "GG_ShiftTech.fuse",
+          "h": "099bbebd131fa533c743eb7f1aaa5446a14afa161ee9e47d9aaa17d4b9f7cec7"
         },
         {
           "p": 0,
@@ -1200,11 +1205,15 @@
         "Transition Layer",
         "Shift Lab"
       ],
-      "notes": "Adds the engine older Crop Close clips use (GG_CropClose). Restart Resolve after updating.",
+      "notes": "Transition Layer: new Across Cut mode and the Tech transition. Lay it over a cut, turn Tech on, press Grab Both Shots. Restart Resolve after updating.",
       "requires": [
         "gg-film-burns"
       ],
       "history": [
+        {
+          "v": "1.9",
+          "note": "Transition Layer: new Across Cut mode and the Tech transition. Lay it over a cut, turn Tech on, press Grab Both Shots. Restart Resolve after updating."
+        },
         {
           "v": "1.8",
           "note": "Adds the engine older Crop Close clips use (GG_CropClose). Restart Resolve after updating."
@@ -1232,10 +1241,6 @@
         {
           "v": "1.2",
           "note": "Burns controls hide when Burns is off, with a divider between Mix and Burn FX."
-        },
-        {
-          "v": "1.1",
-          "note": "Transition Lab no longer goes black when the Film Burns pack is not installed."
         }
       ]
     },
@@ -3257,7 +3262,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-22T23:24:38.636164Z",
+  "updatedAt": "2026-12-23T00:32:47.870606Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
