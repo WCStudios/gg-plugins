@@ -1108,10 +1108,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.14",
-      "size": 346042,
-      "sha256": "9665b16910f3e50fc5f137329f68e842a0cf512544f63df95b1b69e163900fc5",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.14.zip",
+      "version": "1.15",
+      "size": 347391,
+      "sha256": "e7f3e4c4d6feed7a5bbd858038d260846204956ed330d65dc33a961afdf2481c",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.15.zip",
       "files": [
         {
           "p": 2,
@@ -1141,7 +1141,7 @@
         {
           "p": 2,
           "f": "GG_ShiftTech.fuse",
-          "h": "7a92ff5cb2fccf57536623158b3f371b8ba3397a1e9ef97c5bdc4d7ca133eaf5"
+          "h": "ed44e04247b95cd70399c523291ff70949c13a8bbf9f76e44f31143d91eb8eaf"
         },
         {
           "p": 0,
@@ -1219,11 +1219,15 @@
         "Transition Layer",
         "Shift Lab"
       ],
-      "notes": "Tech: four new moves, Grid, Stack, Strip and Orbit, in place of Jump. Parts inside an effect now open with Show | Hide switches. Restart Resolve after updating.",
+      "notes": "Tech: Grid, Stack and Strip get a Pieces list. Hunt jumps harder. Guide lines lock to the real corners and slide out cleanly when the frame closes. Restart Resolve after updating.",
       "requires": [
         "gg-film-burns"
       ],
       "history": [
+        {
+          "v": "1.15",
+          "note": "Tech: Grid, Stack and Strip get a Pieces list. Hunt jumps harder. Guide lines lock to the real corners and slide out cleanly when the frame closes. Restart Resolve after updating."
+        },
         {
           "v": "1.14",
           "note": "Tech: four new moves, Grid, Stack, Strip and Orbit, in place of Jump. Parts inside an effect now open with Show | Hide switches. Restart Resolve after updating."
@@ -1251,10 +1255,6 @@
         {
           "v": "1.8",
           "note": "Adds the engine older Crop Close clips use (GG_CropClose). Restart Resolve after updating."
-        },
-        {
-          "v": "1.7",
-          "note": "Transition Layer: Slash, Chevron and Ring wipes and a Beat Timing section. Restart Resolve after updating."
         }
       ]
     },
@@ -3276,7 +3276,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-23T05:48:11.881089Z",
+  "updatedAt": "2026-12-23T06:06:42.693648Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
