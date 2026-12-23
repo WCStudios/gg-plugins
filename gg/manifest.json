@@ -971,10 +971,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.7",
-      "size": 899620,
-      "sha256": "47d838ca6082b38848554fad7edd0a7ab82d38be0197a2ac96aebd27681d75d7",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/drift-1.7.zip",
+      "version": "1.8",
+      "size": 901784,
+      "sha256": "68b59837f57665a0812e221f260289906336b51467a11709b902bbb86abc0d6a",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/drift-1.8.zip",
       "files": [
         {
           "p": 1,
@@ -989,7 +989,7 @@
         {
           "p": 1,
           "f": "GG_Drift.fuse",
-          "h": "b9940274e4da5fc71e290ba40294149e7212bf9378b050b794925658ee588580"
+          "h": "a59eb95416705ec3eab92c535616b81c01f2fb75a2adb94d2f6c708faa294d92"
         },
         {
           "p": 0,
@@ -1019,7 +1019,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Drift | Grain&Gate/Drift Layer | Drift.setting",
-          "h": "248986b93ad8d6bb9eac4fb54db95423c06563d3b776d8b8c3c94e0f01d78fd0"
+          "h": "c13d474c19930ca0db92bb05f7ec88950ae5262565ff7c75ac2392b6b1972f5f"
         },
         {
           "p": 0,
@@ -1029,7 +1029,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Drift | Grain&Gate/Movement Layer | Drift.setting",
-          "h": "7fd1371e86fca28105a4a07714a39eea455e9d34652e6c7104c85895a60c860e"
+          "h": "1c4f2761f64dbd8c45d6a199ea2ff52d889b4a7881af833453bc58755ea973bb"
         },
         {
           "p": 0,
@@ -1051,6 +1051,10 @@
         "Camera Path"
       ],
       "history": [
+        {
+          "v": "1.8",
+          "note": "Punch now has Start Here and End Here buttons, set with the playhead and free of the peak. Playhead to Middle keeps its marker centered however the layer is trimmed. Restart Resolve after updating."
+        },
         {
           "v": "1.7",
           "note": "Drift Layer is now the transition: Slide, Zoom and Rotate, with Punch on the Start half, the End half or both. Gradual moves live in their own Movement Layer. Both are lighter. Restart Resolve after updating."
@@ -1080,7 +1084,7 @@
           "note": "Camera Layer: Fine Tune delays for zoom, position and the three rotations."
         }
       ],
-      "notes": "Drift Layer is now the transition: Slide, Zoom and Rotate, with Punch on the Start half, the End half or both. Gradual moves live in their own Movement Layer. Both are lighter. Restart Resolve after updating."
+      "notes": "Punch now has Start Here and End Here buttons, set with the playhead and free of the peak. Playhead to Middle keeps its marker centered however the layer is trimmed. Restart Resolve after updating."
     },
     {
       "id": "shift",
@@ -3276,7 +3280,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-23T06:44:53.366586Z",
+  "updatedAt": "2026-12-23T06:46:22.085462Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
