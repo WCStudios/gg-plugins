@@ -1108,10 +1108,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.15",
-      "size": 347391,
-      "sha256": "e7f3e4c4d6feed7a5bbd858038d260846204956ed330d65dc33a961afdf2481c",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.15.zip",
+      "version": "1.16",
+      "size": 355984,
+      "sha256": "5a085e158c17136d9c0045f98f0f27f77eb5ff426f5c9a4d9e86ba3f30830b18",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.16.zip",
       "files": [
         {
           "p": 2,
@@ -1141,7 +1141,7 @@
         {
           "p": 2,
           "f": "GG_ShiftTech.fuse",
-          "h": "ed44e04247b95cd70399c523291ff70949c13a8bbf9f76e44f31143d91eb8eaf"
+          "h": "aa3203d997e9436bc161076bd59fc0b660d85a4e2d9a7aa2c7eb37b495c3a216"
         },
         {
           "p": 0,
@@ -1211,7 +1211,7 @@
         {
           "p": 2,
           "f": "GG_ShiftCam2.fuse",
-          "h": "9e80b7b5df8da02dfb0b4cc33f7b3d884e3f9bd8de4550130bc2d3eee80fdd5c"
+          "h": "0bd3a05fefed1a76a39b820e4c1b80f131addc3c2b16f2f7f6ea6d4acd83f7a4"
         }
       ],
       "cover": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/covers/shift-line.png",
@@ -1219,11 +1219,15 @@
         "Transition Layer",
         "Shift Lab"
       ],
-      "notes": "Tech: Grid, Stack and Strip get a Pieces list. Hunt jumps harder. Guide lines lock to the real corners and slide out cleanly when the frame closes. Restart Resolve after updating.",
+      "notes": "New effect: Collage. The shot breaks into a flush grid and the next clip arrives piece by piece, with the moving subject last. Cam Focus is back to its soft rack, cleaned up. Playhead to Middle keeps its marker centered however the layer is trimmed. Restart Resolve after updating.",
       "requires": [
         "gg-film-burns"
       ],
       "history": [
+        {
+          "v": "1.16",
+          "note": "New effect: Collage. The shot breaks into a flush grid and the next clip arrives piece by piece, with the moving subject last. Cam Focus is back to its soft rack, cleaned up. Playhead to Middle keeps its marker centered however the layer is trimmed. Restart Resolve after updating."
+        },
         {
           "v": "1.15",
           "note": "Tech: Grid, Stack and Strip get a Pieces list. Hunt jumps harder. Guide lines lock to the real corners and slide out cleanly when the frame closes. Restart Resolve after updating."
@@ -1251,10 +1255,6 @@
         {
           "v": "1.9",
           "note": "Transition Layer: new Across Cut mode and the Tech transition. Lay it over a cut, turn Tech on, press Grab Both Shots. Restart Resolve after updating."
-        },
-        {
-          "v": "1.8",
-          "note": "Adds the engine older Crop Close clips use (GG_CropClose). Restart Resolve after updating."
         }
       ]
     },
@@ -3276,7 +3276,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-23T06:26:12.921885Z",
+  "updatedAt": "2026-12-23T06:44:53.366586Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
