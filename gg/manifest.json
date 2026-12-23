@@ -1108,10 +1108,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.11",
-      "size": 344402,
-      "sha256": "9c3efda75df1102097ba6e721a838d21d6d05b556815f72f20a2c646ba9da795",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.11.zip",
+      "version": "1.12",
+      "size": 344409,
+      "sha256": "0e7c729ad7e9ae7b5ccb07c099b61825073e72d4e15b7e313ea40593617d8f7b",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.12.zip",
       "files": [
         {
           "p": 2,
@@ -1219,11 +1219,15 @@
         "Transition Layer",
         "Shift Lab"
       ],
-      "notes": "Transition Layer: Full | Split, with Full as the default. Shape Wipes rebuilt with torn paper, staggered layers, motion blur and shadows. Custom Iris with four shapes and borders. New Echo, stronger Lens with Prism and Flare, new Cam moves (Focus, Punch, Crash, Roll, Tilt). Tech gets Frame, Trails and Shot Behind. Ease dropdowns on Tech and Shape Wipes. Restart Resolve after updating.",
+      "notes": "Transition Layer: Shape Wipes now start with motion blur off. Turn it up under Shape Wipes, Fine Tune.",
       "requires": [
         "gg-film-burns"
       ],
       "history": [
+        {
+          "v": "1.12",
+          "note": "Transition Layer: Shape Wipes now start with motion blur off. Turn it up under Shape Wipes, Fine Tune."
+        },
         {
           "v": "1.11",
           "note": "Transition Layer: Full | Split, with Full as the default. Shape Wipes rebuilt with torn paper, staggered layers, motion blur and shadows. Custom Iris with four shapes and borders. New Echo, stronger Lens with Prism and Flare, new Cam moves (Focus, Punch, Crash, Roll, Tilt). Tech gets Frame, Trails and Shot Behind. Ease dropdowns on Tech and Shape Wipes. Restart Resolve after updating."
@@ -1251,10 +1255,6 @@
         {
           "v": "1.5",
           "note": "Transition Layer runs on the new Shift camera engine. Restart Resolve after updating."
-        },
-        {
-          "v": "1.4",
-          "note": "Transition Lab is now Transition Layer | Shift. Same tool, new name; the old one is removed on update."
         }
       ]
     },
@@ -3276,7 +3276,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-23T05:02:36.723693Z",
+  "updatedAt": "2026-12-23T05:38:53.745484Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
