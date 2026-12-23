@@ -971,10 +971,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.6",
-      "size": 1115753,
-      "sha256": "a3b341755ced5ccc1e21aa56408f4a88255b5f1b53db6eaec2e7028ce1acf83f",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/drift-1.6.zip",
+      "version": "1.7",
+      "size": 899620,
+      "sha256": "47d838ca6082b38848554fad7edd0a7ab82d38be0197a2ac96aebd27681d75d7",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/drift-1.7.zip",
       "files": [
         {
           "p": 1,
@@ -989,7 +989,7 @@
         {
           "p": 1,
           "f": "GG_Drift.fuse",
-          "h": "918d4303e4ae82079a18caf12ee5b9bbfe79e614569e1d4432af5bbdef416023"
+          "h": "b9940274e4da5fc71e290ba40294149e7212bf9378b050b794925658ee588580"
         },
         {
           "p": 0,
@@ -1019,7 +1019,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Drift | Grain&Gate/Drift Layer | Drift.setting",
-          "h": "3f23f17e2704391f391020829cb712c6a5bce0d8a24b19b645ef12b358a2f1c0"
+          "h": "248986b93ad8d6bb9eac4fb54db95423c06563d3b776d8b8c3c94e0f01d78fd0"
         },
         {
           "p": 0,
@@ -1029,7 +1029,7 @@
         {
           "p": 0,
           "f": "Grain&Gate/Drift | Grain&Gate/Movement Layer | Drift.setting",
-          "h": "3a633ff11fd1ed83a3867abc6631aea070466c2f3032aebbfa946f4bfc2cf7af"
+          "h": "7fd1371e86fca28105a4a07714a39eea455e9d34652e6c7104c85895a60c860e"
         },
         {
           "p": 0,
@@ -1051,6 +1051,10 @@
         "Camera Path"
       ],
       "history": [
+        {
+          "v": "1.7",
+          "note": "Drift Layer is now the transition: Slide, Zoom and Rotate, with Punch on the Start half, the End half or both. Gradual moves live in their own Movement Layer. Both are lighter. Restart Resolve after updating."
+        },
         {
           "v": "1.6",
           "note": "Drift Layer 2.22: punch shots 1, 2 or 3 with their own End Shot Here button, zoom and point; slide arrows flipped. Restart Resolve after updating."
@@ -1076,7 +1080,7 @@
           "note": "Camera Layer: Fine Tune delays for zoom, position and the three rotations."
         }
       ],
-      "notes": "Drift Layer 2.22: punch shots 1, 2 or 3 with their own End Shot Here button, zoom and point; slide arrows flipped. Restart Resolve after updating."
+      "notes": "Drift Layer is now the transition: Slide, Zoom and Rotate, with Punch on the Start half, the End half or both. Gradual moves live in their own Movement Layer. Both are lighter. Restart Resolve after updating."
     },
     {
       "id": "shift",
@@ -3272,7 +3276,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-23T05:01:22.940238Z",
+  "updatedAt": "2026-12-23T05:02:36.723693Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
