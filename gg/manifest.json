@@ -1108,10 +1108,10 @@
       ],
       "scope": "system",
       "subfolder": null,
-      "version": "1.12",
-      "size": 344409,
-      "sha256": "0e7c729ad7e9ae7b5ccb07c099b61825073e72d4e15b7e313ea40593617d8f7b",
-      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.12.zip",
+      "version": "1.13",
+      "size": 344423,
+      "sha256": "5b9edefeb51926157fce69dc86dafa93057126fc48148e8c279848022193d683",
+      "url": "https://raw.githubusercontent.com/WCStudios/gg-plugins/main/gg/shift-1.13.zip",
       "files": [
         {
           "p": 2,
@@ -1219,11 +1219,15 @@
         "Transition Layer",
         "Shift Lab"
       ],
-      "notes": "Transition Layer: Shape Wipes now start with motion blur off. Turn it up under Shape Wipes, Fine Tune.",
+      "notes": "Transition Layer: Shape Wipes start with motion blur off (turn it up under Fine Tune), and Echo has a cleaner layout.",
       "requires": [
         "gg-film-burns"
       ],
       "history": [
+        {
+          "v": "1.13",
+          "note": "Transition Layer: Shape Wipes start with motion blur off (turn it up under Fine Tune), and Echo has a cleaner layout."
+        },
         {
           "v": "1.12",
           "note": "Transition Layer: Shape Wipes now start with motion blur off. Turn it up under Shape Wipes, Fine Tune."
@@ -1251,10 +1255,6 @@
         {
           "v": "1.6",
           "note": "Adds the Shift Core engine (GG_ShiftCore) so projects made with the Shift Core test open on every Mac. Restart Resolve after updating."
-        },
-        {
-          "v": "1.5",
-          "note": "Transition Layer runs on the new Shift camera engine. Restart Resolve after updating."
         }
       ]
     },
@@ -3276,7 +3276,7 @@
       "tint": "#FF9A4D"
     }
   ],
-  "updatedAt": "2026-12-23T05:38:53.745484Z",
+  "updatedAt": "2026-12-23T05:41:33.431855Z",
   "launcher": {
     "version": "0.9.23",
     "notes": "Your own Grade and Text Lab preset lists are put back after every plugin update.",
